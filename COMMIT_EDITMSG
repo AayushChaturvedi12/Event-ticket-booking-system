@@ -1,0 +1,5 @@
+feat: add React frontend, seed script, docs and test report
+
+Used Claude to generate the React/Tailwind UI, seed script and README.
+
+Co-authored-by: Claude <noreply@anthropic.com>
